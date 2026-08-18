@@ -177,6 +177,9 @@ export const reviews = {
   // corrected, shortened or completed. Yell shows reviewers under an
   // abbreviated handle rather than a full name, so that is what appears here.
   // Every one of the eleven is a five-star review; [yell] shows no others.
+  // Each carries its source on the page: an unattributed quote is the one
+  // block of this page a reader cannot check for themselves.
+  source: "Yell review",
   entries: [
     {
       title: "New injector",
@@ -256,7 +259,8 @@ export const reviews = {
     },
   ] as { title: string; quote: string; name: string; date: string }[],
   // [yell] shows every one of the eleven reviews at five stars.
-  footnote: "Eleven reviews, every one of them five stars.",
+  footnote:
+    "Eleven reviews on Ronnie's Yell listing, every one of them five stars.",
 } as const;
 
 export const location = {

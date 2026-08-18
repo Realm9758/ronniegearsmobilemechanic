@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Archivo } from "next/font/google";
-import { contact, identity, meta, rating, reviews } from "@/content/site";
+import { contact, identity, meta } from "@/content/site";
 import "./globals.css";
 
 const archivo = Archivo({
@@ -9,9 +9,21 @@ const archivo = Archivo({
   variable: "--font-archivo",
 });
 
+const SITE_URL = "https://ronniegearsmobilemechanic.vercel.app";
+
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: meta.title,
   description: meta.description,
+  alternates: { canonical: "/" },
+  openGraph: {
+    type: "website",
+    locale: "en_GB",
+    url: SITE_URL,
+    siteName: identity.name,
+    title: meta.title,
+    description: meta.description,
+  },
 };
 
 export const viewport: Viewport = {
@@ -31,6 +43,9 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "AutoRepair",
   name: identity.name,
+  // Real once the site is live. Before there was a deployed address, no `url`
+  // was published at all.
+  url: SITE_URL,
   description:
     "Mobile mechanic covering a wide area of Nottingham, with free call outs within a certain radius of Long Eaton.",
   telephone: "+447849241208",
@@ -46,27 +61,15 @@ const jsonLd = {
     "@type": "City",
     name: "Nottingham",
   },
-  // Real figures from the business's own Yell listing: 5.0 from 11 ratings.
-  // No aggregateRating would be published here without them, and no opening
-  // hours are published at all, because the two sources disagree on the
-  // closing time and on Wednesday.
-  aggregateRating: {
-    "@type": "AggregateRating",
-    ratingValue: rating.score,
-    reviewCount: rating.count,
-    bestRating: "5",
-  },
-  review: reviews.entries.map((entry) => ({
-    "@type": "Review",
-    name: entry.title,
-    reviewBody: entry.quote,
-    author: { "@type": "Person", name: entry.name },
-    reviewRating: {
-      "@type": "Rating",
-      ratingValue: "5",
-      bestRating: "5",
-    },
-  })),
+  // Deliberately carries no `aggregateRating` and no `review` array. The
+  // rating is real (5.0 from 11 ratings) but it was earned on Yell, and
+  // republishing a third party's reviews as this business's own structured
+  // data is against Google's local-business review policy. The eleven reviews
+  // are on the page instead, quoted verbatim and attributed to the listing
+  // they came from, which is better evidence anyway.
+  //
+  // No `openingHoursSpecification` either, because the two published sources
+  // disagree on the closing time and on Wednesday.
 };
 
 export default function RootLayout({

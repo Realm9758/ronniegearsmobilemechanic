@@ -21,9 +21,9 @@ const STAR_PATH =
  * the drawing anyway, because the score is read from the data and not from a
  * hardcoded row.
  */
-function Stars({ idPrefix }: { idPrefix: string }) {
+function Stars({ idPrefix, label }: { idPrefix: string; label?: string }) {
   return (
-    <span className="stars" aria-hidden="true">
+    <span className="stars" role={label ? "img" : undefined} aria-label={label} aria-hidden={label ? undefined : true}>
       {[0, 1, 2, 3, 4].map((i) => {
         const fill = Math.min(Math.max(rating.scoreValue - i, 0), 1);
         const id = `${idPrefix}-star-${i}`;
@@ -175,13 +175,13 @@ export default function Page() {
           </div>
         </section>
 
-        <div className="discountBand">
-          <div className="container discountInner">
-            <h2 className="discountHeading">{discounts.heading}</h2>
+        <section className="discountBand" id="discounts">
+          <div className="container">
+            <h2 className="sectionHead">{discounts.heading}</h2>
             <p className="discountLead">{discounts.lead}</p>
             <p className="discountNote">{discounts.note}</p>
           </div>
-        </div>
+        </section>
 
         <section className="section" id="reviews">
           <div className="container">
@@ -191,14 +191,20 @@ export default function Page() {
                 {reviews.entries.map((entry, i) => (
                   <figure className="reviewCard" key={entry.name}>
                     <div className="reviewTop">
-                      <Stars idPrefix={`review-${i}`} />
+                      <Stars
+                        idPrefix={`review-${i}`}
+                        label={`${rating.score} out of ${rating.best}`}
+                      />
                       <span className="reviewDate">{entry.date}</span>
                     </div>
                     <h3 className="reviewTitle">{entry.title}</h3>
                     <blockquote className="reviewQuote">
                       {entry.quote}
                     </blockquote>
-                    <figcaption className="reviewName">{entry.name}</figcaption>
+                    <figcaption className="reviewName">
+                      {entry.name}
+                      <span className="reviewSource">{reviews.source}</span>
+                    </figcaption>
                   </figure>
                 ))}
               </div>

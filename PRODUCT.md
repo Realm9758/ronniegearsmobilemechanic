@@ -14,7 +14,7 @@ web
 
 Next.js 16 App Router, React 19, TypeScript, deployed to Vercel. Specified by
 the user in the original request, and the same stack as the eight sibling
-local-trade sites.
+local-trade sites that came before this one.
 
 ## Users
 
@@ -79,9 +79,10 @@ Confirmed contact and hours:
   10:00-17:30; Wed closed.
 
 The two sources disagree on the closing time and on Wednesday. This is
-unresolved and listed as pending; the page states the Yell schedule, which is
-the only complete published week, and says where it came from in the source
-comments rather than on the page.
+unresolved and listed as pending. The only fact both sources agree on is that
+the day starts at 10:00, so "Open from 10am" is the only hours statement on the
+page. No weekly schedule is published anywhere on the site, and the JSON-LD
+carries no `openingHoursSpecification`.
 
 Explicitly undecided: prices, labour rate, call-out charge, warranty, VAT
 registration, the radius of the free call-out area, an email address, a logo,
@@ -96,9 +97,16 @@ and a domain name.
   self-written copy that survives: "Mobile mechanic bringing the garage to
   you.", "Fully Insured And Free, No Obligation Quotes.", "Covering a wide area
   of Nottingham with free call outs within a certain radius of Long Eaton."
-- **Standing preference: the house canon.** The user has chosen the dark
-  professional canon on each of the last three sibling builds. Direction is
-  still put to them before building.
+- **Standing preference: the house canon.** This is the ninth site in the
+  family and the fifth built in the dark professional canon, after Showroom
+  Shine, CJ Valeting, M&A Auto Service and A V Car Mobile Mechanic. On the four
+  occasions the direction has been offered cleanly, the user has taken the
+  canon exit every time. Direction is still put to them before building,
+  because they use the exit deliberately.
+- **Accent: Trent green**, chosen by the user from three offered on 18 Aug
+  2026, and the only thing separating this build from its four canon siblings'
+  champagne gold, claret, signal amber and Spode cobalt.
+- **Craft bar:** the user's own showroomdetailing and CJValeting builds.
 - **No photography exists** and stock imagery is refused, so the first viewport
   is lit rather than shot.
 

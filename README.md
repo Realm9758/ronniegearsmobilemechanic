@@ -77,11 +77,18 @@ Yell, and those complete versions are what the page carries.
 
 ## Structured data
 
-`app/layout.tsx` emits `AutoRepair` JSON-LD with all eleven reviews. It carries
-an `aggregateRating` only because a real score and count exist (5.0 from 11
-ratings on the business's own Yell listing). It carries no
-`openingHoursSpecification`, because the two published sources disagree. Do not
-add either without the real figure behind it.
+`app/layout.tsx` emits `AutoRepair` JSON-LD: name, description, phone, postal
+address, area served and the site URL.
+
+It deliberately carries **no `aggregateRating` and no `review` array**. The 5.0
+from 11 ratings is real, but it was earned on Yell, and republishing a third
+party's reviews as this business's own structured data is against Google's
+local-business review policy. The eleven reviews are on the page instead, quoted
+verbatim and attributed to the listing they came from. If Ronnie later collects
+reviews directly, they can be marked up.
+
+It carries no `openingHoursSpecification` either, because the two published
+sources disagree. Do not add one without asking him which week is right.
 
 ## Design
 
