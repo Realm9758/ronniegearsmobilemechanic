@@ -1,0 +1,257 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-08-18T00:00:00Z",
+  "title": "Design System: Ronniegears Mobile Mechanic",
+  "extensions": {
+    "colorMeta": {
+      "graphite-ground": {
+        "role": "neutral",
+        "displayName": "Graphite Ground",
+        "canonical": "#0b0f0d",
+        "note": "The page, the browser theme colour and the scrollbar track. Near-black run a degree green so the work light has somewhere to sit.",
+        "tonalRamp": ["#050706", "#0b0f0d", "#111614", "#171d1a", "#27332d", "#35473d", "#6f7873", "#bfc7c2"]
+      },
+      "graphite-panel": {
+        "role": "neutral",
+        "displayName": "Graphite Panel",
+        "canonical": "#111614",
+        "note": "The only lifted surfaces: the discounts band and the review cards. Lift is tonal, never a shadow.",
+        "tonalRamp": ["#070a09", "#0b0f0d", "#111614", "#171d1a", "#232b27", "#3a453f", "#7c857f", "#c6cdc9"]
+      },
+      "graphite-raised": {
+        "role": "neutral",
+        "displayName": "Graphite Raised",
+        "canonical": "#171d1a",
+        "note": "Third tonal step, held in reserve for a surface stacked on panel.",
+        "tonalRamp": ["#090c0a", "#0e1210", "#171d1a", "#1f2723", "#2c3630", "#465248", "#8b948e", "#ced4d0"]
+      },
+      "trent": {
+        "role": "primary",
+        "displayName": "Trent Green",
+        "canonical": "#45a37a",
+        "note": "The lamp colour and the whole of the accent. Call action, star fills, the rule under each h2, hero sub-line, service group titles, closing phone number, focus ring, caret, selection.",
+        "tonalRamp": ["#0c2419", "#153c2a", "#1f573c", "#2f7355", "#45a37a", "#6fc79c", "#a2ddc0", "#d5f0e3"]
+      },
+      "trent-bright": {
+        "role": "primary",
+        "displayName": "Trent Bright",
+        "canonical": "#6fc79c",
+        "note": "Hover only, on the primary button and the closing phone number. Never a resting colour.",
+        "tonalRamp": ["#0f2c1f", "#194532", "#256147", "#37855f", "#4fa87c", "#6fc79c", "#9adcbc", "#cdf0de"]
+      },
+      "trent-deep": {
+        "role": "primary",
+        "displayName": "Trent Deep",
+        "canonical": "#2f7355",
+        "note": "Pressed state of the primary button. Darker than the resting fill, so the button visibly goes down under a thumb.",
+        "tonalRamp": ["#081a12", "#0e2b1e", "#164029", "#1f5740", "#2f7355", "#45a37a", "#7fcfa6", "#c9ecdb"]
+      },
+      "trent-ink": {
+        "role": "primary",
+        "displayName": "Trent Ink",
+        "canonical": "#04120c",
+        "note": "Label colour on a green fill. Green fill never carries white text.",
+        "tonalRamp": ["#020906", "#04120c", "#082017", "#0e3324", "#164a35", "#25714f", "#57ab83", "#a9dcc4"]
+      },
+      "workshop-white": {
+        "role": "neutral",
+        "displayName": "Workshop White",
+        "canonical": "#f2f5f3",
+        "note": "Headings, service items, strong contact values. Never #fff.",
+        "tonalRamp": ["#1b201d", "#2f3733", "#48524d", "#697570", "#8f9a95", "#b6bfba", "#d9dedb", "#f2f5f3"]
+      },
+      "steel-mid": {
+        "role": "neutral",
+        "displayName": "Steel Mid",
+        "canonical": "#bfc7c2",
+        "note": "Every paragraph of running body copy, leads and review quotes.",
+        "tonalRamp": ["#171b19", "#282f2c", "#3d4642", "#5a635e", "#7c857f", "#9ea7a1", "#bfc7c2", "#e2e7e4"]
+      },
+      "steel-dim": {
+        "role": "neutral",
+        "displayName": "Steel Dim",
+        "canonical": "#939c97",
+        "note": "Labels, notes, dates, footnotes, footer. The floor of the text ramp; minimum measured contrast on the ground is 6.22:1.",
+        "tonalRamp": ["#141715", "#232825", "#353c38", "#4e5652", "#6c746f", "#8b948e", "#939c97", "#c4cbc7"]
+      },
+      "hairline": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "rgba(242, 245, 243, 0.12)",
+        "note": "The only structural device in the system. Section tops, cell dividers, list separators, card borders. Always exactly 1px.",
+        "tonalRamp": ["rgba(242,245,243,0.04)", "rgba(242,245,243,0.08)", "rgba(242,245,243,0.12)", "rgba(242,245,243,0.16)", "rgba(242,245,243,0.22)", "rgba(242,245,243,0.32)", "rgba(242,245,243,0.5)", "rgba(242,245,243,0.75)"]
+      },
+      "hairline-strong": {
+        "role": "neutral",
+        "displayName": "Hairline Strong",
+        "canonical": "rgba(242, 245, 243, 0.22)",
+        "note": "Reserved for the ghost button border, the service group underline, unfilled star remainder and card hover.",
+        "tonalRamp": ["rgba(242,245,243,0.06)", "rgba(242,245,243,0.12)", "rgba(242,245,243,0.18)", "rgba(242,245,243,0.22)", "rgba(242,245,243,0.3)", "rgba(242,245,243,0.42)", "rgba(242,245,243,0.6)", "rgba(242,245,243,0.85)"]
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "The name lockup only, once per page. Widened on Archivo's wdth axis to 128%, narrowing to 110% under 720px and 100% under 420px." },
+      "headline": { "displayName": "Headline", "purpose": "Every h2, all at one rank, each carrying the same 2.75rem x 2px Trent green rule." },
+      "title": { "displayName": "Title", "purpose": "h3s inside a section: promise titles, service group titles (green, 0.16em), review titles (sentence case, because the reviewer wrote them)." },
+      "body": { "displayName": "Body", "purpose": "All running copy in Steel Mid at 1.6 line height. Measure capped at 68ch, 46ch for the hero tagline, 26ch for the area statement." },
+      "lead": { "displayName": "Lead", "purpose": "The one-sentence opener under a heading. Held below the h2's own ceiling so it never reads as a competing heading." },
+      "label": { "displayName": "Label", "purpose": "Credential labels, contact dt terms, the area base label. 0.7rem uppercase at 0.16em in Steel Dim." },
+      "numeral": { "displayName": "Numeral", "purpose": "The closing phone number, set in Trent green with tabular figures. Tabular figures are used on every checkable number." }
+    },
+    "shadows": [],
+    "shadowPolicy": "No box-shadow is declared anywhere in the build and none may be added. Depth is tone (ground to panel to raised), 1px hairline rules, and the lit hero asset. The topbar is the one translucent surface: rgba(11,15,13,0.82) with backdrop-filter: blur(10px) and a hairline bottom border.",
+    "motion": [
+      { "name": "ease-state", "value": "150ms ease-out", "purpose": "The only state transition in the system. Colour and border-colour only; never size, position or shadow." },
+      { "name": "ease-settle", "value": "cubic-bezier(0.22, 1, 0.36, 1)", "purpose": "Easing for the single authored entrance on the first viewport." },
+      { "name": "lampUp", "value": "1400ms var(--ease-settle) both; opacity 0.35 to 1, brightness(0.5) to brightness(1)", "purpose": "The work light comes up behind the lockup. First viewport only, inside prefers-reduced-motion: no-preference." },
+      { "name": "rise", "value": "900ms var(--ease-settle) both; opacity 0 to 1, translateY(14px) to none", "purpose": "The lockup settles under the lamp in four staggered steps at 120/220/320/420ms. Nothing below the first viewport animates in." }
+    ],
+    "breakpoints": [
+      { "name": "wide", "value": "1080px", "purpose": "Four-column grids become two; reviews drop to two columns." },
+      { "name": "mid", "value": "860px", "purpose": "The promise row and the discounts band stack; promise dividers rotate from left borders to top borders." },
+      { "name": "phone", "value": "720px", "purpose": "Everything becomes one column, the credential band becomes 2x2, --block drops to 2.25rem, and the hero light swaps to the portrait asset." },
+      { "name": "narrow", "value": "420px", "purpose": "Hero buttons go full width; the lockup's wdth axis returns to 100%." },
+      { "name": "brand-short", "value": "700px", "purpose": "The topbar brand mark swaps to its short form rather than wrapping." }
+    ],
+    "container": { "maxWidth": "1180px", "gutter": "clamp(1.25rem, 4vw, 2.5rem)", "measure": "68ch" },
+    "assets": [
+      { "name": "worklight.svg", "purpose": "The hero image, landscape. A produced asset in five named parts: pool on the ground, contact shadow, lamp head, throw, domestic wash. Not a stack of CSS ramps, because a single radial gradient reads as a smudge and not as a lamp." },
+      { "name": "worklight-portrait.svg", "purpose": "The same light re-authored in the phone's aspect, swapped in under 720px, because a landscape pool cover-cropped into a phone falls off the edge." },
+      { "name": "worklight-close.svg", "purpose": "The same light centred and turned down, behind the closing phone number." },
+      { "name": "app/icon.svg", "purpose": "The favicon mark: a Trent green R inside a hairline-weight rounded frame on the graphite ground." }
+    ],
+    "accessibility": {
+      "minTextContrast": "6.22:1 measured on the graphite ground",
+      "focusRing": "2px solid var(--trent) at 3px offset, 2px radius",
+      "touchTargetFloor": "44px on phone; bought with padding-block and returned with an equal negative margin-block so the grid does not move",
+      "textAlternatives": "Every star row carries either an aria-label with the score out of the best, or a visually hidden 'out of 5' beside the printed number"
+    },
+    "structuredDataPolicy": "The JSON-LD deliberately carries no aggregateRating and no review array. The 5.0 from 11 ratings is real but was earned on a third-party listing, and republishing it as first-party structured data breaches Google's local-business review policy. No openingHoursSpecification either, because the published sources disagree. Standing rule: do not add them back."
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The call action. The only filled element on the page.",
+      "html": "<a class=\"ds-btn ds-btn-primary\" href=\"tel:+447849241208\">Call 07849 241208</a>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.55rem; padding: 0.95rem 1.6rem; border: 1px solid transparent; border-radius: 3px; font-family: Archivo, 'Helvetica Neue', Arial, sans-serif; font-weight: 650; font-size: 0.95rem; font-stretch: 108%; letter-spacing: 0.04em; text-transform: uppercase; text-decoration: none; white-space: nowrap; cursor: pointer; transition: background-color 150ms ease-out, border-color 150ms ease-out, color 150ms ease-out; } .ds-btn-primary { background: #45a37a; color: #04120c; } .ds-btn-primary:hover { background: #6fc79c; } .ds-btn-primary:focus-visible { outline: 2px solid #45a37a; outline-offset: 3px; } .ds-btn-primary:active { background: #2f7355; color: #f2f5f3; }"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "The secondary action beside the call. Hairline border, no fill until pressed.",
+      "html": "<a class=\"ds-btn ds-btn-ghost\" href=\"#services\">What Ronnie fixes</a>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.55rem; padding: 0.95rem 1.6rem; border: 1px solid transparent; border-radius: 3px; font-family: Archivo, 'Helvetica Neue', Arial, sans-serif; font-weight: 650; font-size: 0.95rem; font-stretch: 108%; letter-spacing: 0.04em; text-transform: uppercase; text-decoration: none; white-space: nowrap; cursor: pointer; transition: background-color 150ms ease-out, border-color 150ms ease-out, color 150ms ease-out; } .ds-btn-ghost { border-color: rgba(242,245,243,0.22); color: #f2f5f3; } .ds-btn-ghost:hover { border-color: #45a37a; color: #45a37a; } .ds-btn-ghost:focus-visible { outline: 2px solid #45a37a; outline-offset: 3px; } .ds-btn-ghost:active { border-color: #45a37a; background: rgba(69,163,122,0.14); color: #6fc79c; }"
+    },
+    {
+      "name": "Sticky Topbar",
+      "kind": "nav",
+      "refersTo": "topbar",
+      "description": "The whole of the navigation: brand mark left, phone button right. No menu, no second level.",
+      "html": "<header class=\"ds-topbar\"><div class=\"ds-topbar-inner\"><a class=\"ds-brand\" href=\"#top\">Ronniegears Mobile Mechanic</a><a class=\"ds-btn-small\" href=\"tel:+447849241208\">07849 241208</a></div></header>",
+      "css": ".ds-topbar { border-bottom: 1px solid rgba(242,245,243,0.12); background: rgba(11,15,13,0.82); backdrop-filter: blur(10px); } .ds-topbar-inner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 64px; padding-inline: clamp(1.25rem, 4vw, 2.5rem); } .ds-brand { display: inline-flex; align-items: center; min-height: 44px; color: #f2f5f3; font-family: Archivo, 'Helvetica Neue', Arial, sans-serif; font-weight: 650; font-size: 0.95rem; font-stretch: 118%; letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none; } .ds-btn-small { display: inline-flex; align-items: center; justify-content: center; padding: 0.6rem 1rem; border-radius: 3px; background: #45a37a; color: #04120c; font-family: Archivo, 'Helvetica Neue', Arial, sans-serif; font-weight: 650; font-size: 0.85rem; font-stretch: 108%; letter-spacing: 0.04em; text-transform: uppercase; text-decoration: none; transition: background-color 150ms ease-out; } .ds-btn-small:hover { background: #6fc79c; } .ds-btn-small:focus-visible { outline: 2px solid #45a37a; outline-offset: 3px; }"
+    },
+    {
+      "name": "Section Heading",
+      "kind": "custom",
+      "refersTo": "headline",
+      "description": "Every h2 on the page, at one rank, each carrying the same green rule. Demote a section by removing height, never by shrinking its heading.",
+      "html": "<h2 class=\"ds-section-head\">What Ronnie fixes</h2>",
+      "css": ".ds-section-head { margin: 0; color: #f2f5f3; font-family: Archivo, 'Helvetica Neue', Arial, sans-serif; font-weight: 650; font-size: clamp(1.5rem, 3vw, 2.2rem); line-height: 1.1; letter-spacing: 0.01em; text-transform: uppercase; font-stretch: 120%; text-wrap: balance; } .ds-section-head::after { content: \"\"; display: block; width: 2.75rem; height: 2px; margin-top: 1rem; background: #45a37a; }"
+    },
+    {
+      "name": "Credential Band",
+      "kind": "custom",
+      "refersTo": "cred-cell",
+      "description": "The signature component. Four checkable facts pinned along the foot of the first viewport where the photographed sibling sites put a photograph. Carries a near-opaque ground of its own so all four cells read as one row over the lamp's throw.",
+      "html": "<div class=\"ds-cred\"><div class=\"ds-cred-inner\"><div class=\"ds-cred-cell\"><p class=\"ds-cred-label\">Rated</p><p class=\"ds-cred-value\"><span class=\"ds-stars\"><svg class=\"ds-star\" viewBox=\"0 0 16 16\" role=\"presentation\"><path d=\"M8 0.6l2.06 4.75 5.14.46-3.88 3.4 1.15 5.03L8 11.6l-4.47 2.64 1.15-5.03L.8 5.81l5.14-.46L8 .6z\" fill=\"#45a37a\"/></svg><svg class=\"ds-star\" viewBox=\"0 0 16 16\" role=\"presentation\"><path d=\"M8 0.6l2.06 4.75 5.14.46-3.88 3.4 1.15 5.03L8 11.6l-4.47 2.64 1.15-5.03L.8 5.81l5.14-.46L8 .6z\" fill=\"#45a37a\"/></svg><svg class=\"ds-star\" viewBox=\"0 0 16 16\" role=\"presentation\"><path d=\"M8 0.6l2.06 4.75 5.14.46-3.88 3.4 1.15 5.03L8 11.6l-4.47 2.64 1.15-5.03L.8 5.81l5.14-.46L8 .6z\" fill=\"#45a37a\"/></svg><svg class=\"ds-star\" viewBox=\"0 0 16 16\" role=\"presentation\"><path d=\"M8 0.6l2.06 4.75 5.14.46-3.88 3.4 1.15 5.03L8 11.6l-4.47 2.64 1.15-5.03L.8 5.81l5.14-.46L8 .6z\" fill=\"#45a37a\"/></svg><svg class=\"ds-star\" viewBox=\"0 0 16 16\" role=\"presentation\"><path d=\"M8 0.6l2.06 4.75 5.14.46-3.88 3.4 1.15 5.03L8 11.6l-4.47 2.64 1.15-5.03L.8 5.81l5.14-.46L8 .6z\" fill=\"#45a37a\"/></svg></span><span>5.0</span></p><p class=\"ds-cred-note\">11 ratings</p></div><div class=\"ds-cred-cell\"><p class=\"ds-cred-label\">On the tools</p><p class=\"ds-cred-value\">12+ years</p><p class=\"ds-cred-note\">Own listing</p></div><div class=\"ds-cred-cell\"><p class=\"ds-cred-label\">Qualified</p><p class=\"ds-cred-value\">NVQ Level 3</p><p class=\"ds-cred-note\">Vehicle Maintenance</p></div><div class=\"ds-cred-cell\"><p class=\"ds-cred-label\">Cover</p><p class=\"ds-cred-value\">Fully insured</p><p class=\"ds-cred-note\">Own listing</p></div></div></div>",
+      "css": ".ds-cred { border-top: 1px solid rgba(242,245,243,0.12); background: rgba(9,12,11,0.9); font-family: Archivo, 'Helvetica Neue', Arial, sans-serif; } .ds-cred-inner { display: grid; grid-template-columns: repeat(4, 1fr); padding-inline: clamp(1.25rem, 4vw, 2.5rem); } .ds-cred-cell { padding: 1.1rem 0 1.25rem; } .ds-cred-cell + .ds-cred-cell { padding-left: clamp(0.85rem, 2.2vw, 1.75rem); border-left: 1px solid rgba(242,245,243,0.12); } .ds-cred-label { margin: 0; color: #939c97; font-size: 0.7rem; font-weight: 650; letter-spacing: 0.16em; text-transform: uppercase; } .ds-cred-value { display: flex; align-items: center; gap: 0.5rem; margin: 0.45rem 0 0; color: #f2f5f3; font-size: clamp(0.98rem, 1.7vw, 1.2rem); font-weight: 650; font-stretch: 112%; font-variant-numeric: tabular-nums; line-height: 1.15; } .ds-cred-note { margin: 0.3rem 0 0; color: #939c97; font-size: 0.8rem; line-height: 1.35; } .ds-stars { display: inline-flex; gap: 2px; } .ds-star { width: 13px; height: 13px; flex: none; }"
+    },
+    {
+      "name": "Review Card",
+      "kind": "card",
+      "refersTo": "review-card",
+      "description": "The only card in the system. Runs in masonry-like CSS columns so eleven reviews of uneven length are neither cropped nor padded.",
+      "html": "<figure class=\"ds-review\"><div class=\"ds-review-top\"><span class=\"ds-stars\"><svg class=\"ds-star\" viewBox=\"0 0 16 16\" role=\"presentation\"><path d=\"M8 0.6l2.06 4.75 5.14.46-3.88 3.4 1.15 5.03L8 11.6l-4.47 2.64 1.15-5.03L.8 5.81l5.14-.46L8 .6z\" fill=\"#45a37a\"/></svg><svg class=\"ds-star\" viewBox=\"0 0 16 16\" role=\"presentation\"><path d=\"M8 0.6l2.06 4.75 5.14.46-3.88 3.4 1.15 5.03L8 11.6l-4.47 2.64 1.15-5.03L.8 5.81l5.14-.46L8 .6z\" fill=\"#45a37a\"/></svg><svg class=\"ds-star\" viewBox=\"0 0 16 16\" role=\"presentation\"><path d=\"M8 0.6l2.06 4.75 5.14.46-3.88 3.4 1.15 5.03L8 11.6l-4.47 2.64 1.15-5.03L.8 5.81l5.14-.46L8 .6z\" fill=\"#45a37a\"/></svg><svg class=\"ds-star\" viewBox=\"0 0 16 16\" role=\"presentation\"><path d=\"M8 0.6l2.06 4.75 5.14.46-3.88 3.4 1.15 5.03L8 11.6l-4.47 2.64 1.15-5.03L.8 5.81l5.14-.46L8 .6z\" fill=\"#45a37a\"/></svg><svg class=\"ds-star\" viewBox=\"0 0 16 16\" role=\"presentation\"><path d=\"M8 0.6l2.06 4.75 5.14.46-3.88 3.4 1.15 5.03L8 11.6l-4.47 2.64 1.15-5.03L.8 5.81l5.14-.46L8 .6z\" fill=\"#45a37a\"/></svg></span><span class=\"ds-review-date\">14 May 2026</span></div><h3 class=\"ds-review-title\">Turned up on time and stayed till it was done</h3><blockquote class=\"ds-review-quote\">Arrived on time and stayed till very late to get the job finished. Fair price and no messing about.</blockquote><figcaption class=\"ds-review-name\">A customer<span class=\"ds-review-source\">Yell</span></figcaption></figure>",
+      "css": ".ds-review { break-inside: avoid; margin: 0 0 clamp(1.5rem, 3vw, 2.5rem); padding: 1.5rem 1.5rem 1.35rem; border: 1px solid rgba(242,245,243,0.12); border-radius: 5px; background: #111614; font-family: Archivo, 'Helvetica Neue', Arial, sans-serif; transition: border-color 150ms ease-out; } .ds-review:hover { border-color: rgba(242,245,243,0.22); } .ds-review-top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; } .ds-stars { display: inline-flex; gap: 2px; } .ds-star { width: 13px; height: 13px; flex: none; } .ds-review-date { color: #939c97; font-size: 0.78rem; font-variant-numeric: tabular-nums; white-space: nowrap; } .ds-review-title { margin: 0.85rem 0 0; color: #f2f5f3; font-size: 1rem; font-stretch: 106%; font-weight: 650; letter-spacing: 0.005em; line-height: 1.35; text-transform: none; } .ds-review-quote { margin: 0.7rem 0 0; color: #bfc7c2; font-size: 0.98rem; line-height: 1.62; white-space: pre-line; } .ds-review-name { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; margin-top: 1.1rem; padding-top: 0.9rem; border-top: 1px solid rgba(242,245,243,0.12); color: #bfc7c2; font-size: 0.85rem; letter-spacing: 0.04em; } .ds-review-source { color: #6f7873; font-size: 0.68rem; letter-spacing: 0.08em; text-transform: uppercase; white-space: nowrap; }"
+    },
+    {
+      "name": "Service Index Group",
+      "kind": "custom",
+      "refersTo": "title",
+      "description": "One of four groups in the service index. Named jobs only: a description would be an invented claim, so the section is typographic rather than a wall of prose.",
+      "html": "<div class=\"ds-svc-group\"><h3 class=\"ds-svc-title\">Diagnostics</h3><ul class=\"ds-svc-list\"><li class=\"ds-svc-item\">Engine diagnostics</li><li class=\"ds-svc-item\">Fault code reading</li><li class=\"ds-svc-item\">Electrical faults</li><li class=\"ds-svc-item\">Pre-MOT checks</li></ul></div>",
+      "css": ".ds-svc-group { font-family: Archivo, 'Helvetica Neue', Arial, sans-serif; } .ds-svc-title { margin: 0; padding-bottom: 0.85rem; border-bottom: 1px solid rgba(242,245,243,0.22); color: #45a37a; font-size: 0.78rem; font-weight: 650; font-stretch: 108%; letter-spacing: 0.16em; line-height: 1.1; text-transform: uppercase; } .ds-svc-list { margin: 0.35rem 0 0; padding: 0; list-style: none; } .ds-svc-item { padding: 0.7rem 0; border-bottom: 1px solid rgba(242,245,243,0.12); color: #f2f5f3; font-size: 1.02rem; line-height: 1.35; }"
+    },
+    {
+      "name": "Contact Cell",
+      "kind": "custom",
+      "refersTo": "label",
+      "description": "One cell of the four-up contact grid. The strong value is padded out to a 44px thumb target and pulled back with an equal negative margin so the tap area grows without moving the grid.",
+      "html": "<div class=\"ds-loc-cell\"><dt class=\"ds-loc-term\">Phone</dt><dd class=\"ds-loc-def\"><a class=\"ds-loc-strong\" href=\"tel:+447849241208\">07849 241208</a><span class=\"ds-loc-note\">Free, no obligation quotes</span></dd></div>",
+      "css": ".ds-loc-cell { font-family: Archivo, 'Helvetica Neue', Arial, sans-serif; } .ds-loc-term { color: #939c97; font-size: 0.7rem; font-weight: 650; letter-spacing: 0.16em; text-transform: uppercase; } .ds-loc-def { margin: 0.6rem 0 0; color: #bfc7c2; line-height: 1.5; } .ds-loc-strong { display: block; padding-block: 0.55rem; margin-block: -0.55rem; color: #f2f5f3; font-size: clamp(1.05rem, 1.8vw, 1.2rem); font-weight: 650; font-stretch: 110%; font-variant-numeric: tabular-nums; text-decoration: none; transition: color 150ms ease-out; } a.ds-loc-strong:hover { color: #45a37a; } a.ds-loc-strong:focus-visible { outline: 2px solid #45a37a; outline-offset: 3px; border-radius: 2px; } .ds-loc-note { display: block; margin-top: 0.9rem; color: #939c97; font-size: 0.85rem; }"
+    },
+    {
+      "name": "Closing Phone Number",
+      "kind": "custom",
+      "refersTo": "numeral",
+      "description": "The page's final call, set large in Trent green with tabular figures over the work light turned down and centred.",
+      "html": "<a class=\"ds-booking-phone\" href=\"tel:+447849241208\">07849 241208</a>",
+      "css": ".ds-booking-phone { display: inline-block; margin-top: 2.25rem; color: #45a37a; font-family: Archivo, 'Helvetica Neue', Arial, sans-serif; font-size: clamp(2rem, 7vw, 3.6rem); font-weight: 650; font-stretch: 122%; font-variant-numeric: tabular-nums; letter-spacing: -0.01em; line-height: 1.1; text-decoration: none; text-transform: uppercase; transition: color 150ms ease-out; } .ds-booking-phone:hover { color: #6fc79c; } .ds-booking-phone:focus-visible { outline: 2px solid #45a37a; outline-offset: 3px; border-radius: 2px; }"
+    },
+    {
+      "name": "Inline Text Link",
+      "kind": "custom",
+      "refersTo": "body",
+      "description": "The only underlined link style. Green, with the underline held at 40% until hover.",
+      "html": "<a class=\"ds-text-link\" href=\"#\">Open in Maps</a>",
+      "css": ".ds-text-link { display: inline-block; padding-block: 0.7rem; margin-block: -0.7rem; color: #45a37a; font-family: Archivo, 'Helvetica Neue', Arial, sans-serif; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; text-decoration-color: rgba(69,163,122,0.4); transition: text-decoration-color 150ms ease-out; } .ds-text-link:hover { text-decoration-color: #45a37a; } .ds-text-link:focus-visible { outline: 2px solid #45a37a; outline-offset: 3px; border-radius: 2px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Work Light On The Driveway",
+    "overview": "The page is a dark yard at the end of a working day with one cordless LED lamp stood on the ground. Everything the system does follows from that single fact: the ground is graphite run a degree green (#0b0f0d), the only structural device is a hairline rule, and the one chromatic accent is the colour of the lamp itself. There is no photograph of this business and none may be invented, so the first viewport is lit rather than shot: the light is a produced SVG asset in five named parts (pool on the ground, contact shadow, lamp head, throw, domestic wash), not a stack of CSS radial gradients, because a single radial gradient reads as a smudge and not as a lamp.\n\nDensity is high in the evidence sections and generous everywhere else. Sixteen services are set as a typographic index in four groups rather than as a wall of prose, because descriptions would be invented claims. Eleven reviews of uneven length run in masonry columns and are allowed to be the length they are. Nothing is decorated: an element earns its place by being checkable, and the visual system's job is to make checkable things easy to read at a glance from a phone held beside a car that will not start.\n\nThis is the fifth build in a house canon shared with four sibling trade sites (graphite ground, hairline rules, one rationed accent, wide-stretched Archivo caps against sentence-case body, flat depth). The accent hue is the whole of the divergence. A future surface that reaches for a second hue, a gradient panel, or a soft shadow is not improving the identity, it is leaving it.",
+    "keyCharacteristics": [
+      "Graphite ground with a green cast; nothing on the page is pure black or pure white.",
+      "Hairline rules (rgba(242,245,243,0.12)) do all the structural work: section tops, cell dividers, list separators, card borders.",
+      "One accent, Trent green, rationed to the call action, the stars, the rule under each heading and the phone number.",
+      "Wide-stretched uppercase Archivo (font-stretch 100-128%) against plain sentence-case body.",
+      "Absolutely flat: no box-shadow anywhere in the build.",
+      "The first viewport is lit by a produced asset, authored twice (landscape and portrait) rather than cropped."
+    ],
+    "rules": [
+      { "name": "The One Accent Rule", "body": "Trent green is the only hue on the page, including inside produced assets. The work light is green because a real LED work light reads white-green; a second hue introduced to make an image \"physical\" breaks the world. Green is a luminous hue, so it is held at lower opacity than a cool accent would need.", "section": "colors" },
+      { "name": "The Ration Rule", "body": "Green is permitted on exactly five kinds of thing: the primary call action, the star fills, the rule under a heading, the hero sub-line and group titles, and a phone number. Anything else that wants to be green wants to be Workshop White.", "section": "colors" },
+      { "name": "The Lit Ground Rule", "body": "Any band pinned over the lamp's throw carries a near-opaque ground of its own (rgba(9,12,11,0.9)). Left translucent, one cell reads on lit ground and the next on near-black, and a row stops reading as a row.", "section": "colors" },
+      { "name": "The One Rank Rule", "body": "Every h2 is set at the same size, weight and width, and every one carries the same 2.75rem x 2px green rule. A section that matters less loses height and gains a panel ground; it never loses rank. A lead is never allowed to grow past its own heading's ceiling.", "section": "typography" },
+      { "name": "The Author Outranks The Venue Rule", "body": "In quoted material, the person who wrote it is set larger than the place it was published. The reviewer's handle sits at 0.85rem Steel Mid; the source mark sits at 0.68rem uppercase #6f7873. Invert that and a three-line review ends heavier than it starts.", "section": "typography" },
+      { "name": "The Stretch, Not The Track Rule", "body": "Wide headings are made wide on Archivo's wdth axis, not with letter-spacing. Tracking is reserved for small caps labels (0.14-0.16em). Below 720px the lockup narrows to 110% and below 420px to 100%, because the axis is what yields to the viewport.", "section": "typography" },
+      { "name": "The Rule Rotates Rule", "body": "When a row of hairline-divided cells stacks, the divider rotates from border-left to border-top. A stacked column never loses its rule and never keeps the wrong one.", "section": "layout" },
+      { "name": "The Thumb Floor Rule", "body": "No interactive element is under 44px tall on a phone. Where a target sits inside a text flow, the height is bought with padding-block and given back with an equal negative margin-block, so the tap area grows without moving the grid.", "section": "layout" },
+      { "name": "The Flat Ground Rule", "body": "A surface separates from the ground by changing tone or gaining a hairline border, never by lifting. If a new component needs to look raised, it gets graphite-panel and a 1px hairline, and that is the whole vocabulary.", "section": "elevation" },
+      { "name": "The One Entrance Rule", "body": "Nothing below the first viewport animates in. No scroll-triggered reveals, no counters, no parallax. The page is already there.", "section": "components" }
+    ],
+    "dos": [
+      "Do light a first viewport that has no photograph, using a produced multi-part SVG asset, and author a second frame in the phone's aspect rather than cover-cropping the landscape one.",
+      "Do keep every h2 at one rank with the same 2.75rem x 2px green rule; demote a section by removing height and adding a panel ground, never by shrinking its heading.",
+      "Do carry a near-opaque ground on any band that sits over the lit area.",
+      "Do give every button a pressed state as well as a hover state, and keep every phone-size target at 44px or more by padding it out and pulling it back with a negative margin.",
+      "Do give every star row a text alternative.",
+      "Do set every checkable number (phone, rating, dates) in tabular figures.",
+      "Do widen headings on Archivo's wdth axis and let that axis, not the font size, yield first on small screens.",
+      "Do keep the minimum computed text contrast on the graphite ground at or above the measured 6.22:1 floor."
+    ],
+    "donts": [
+      "Don't add a second hue. Trent green is the whole accent, inside the produced assets as well as the CSS, and it is the only thing that distinguishes this build from its four canon siblings.",
+      "Don't add a box-shadow. This system has none; depth is tone, hairline and the lit asset.",
+      "Don't publish aggregateRating or a review array in the JSON-LD. The 5.0 from 11 ratings is real but was earned on a third-party listing, and republishing it as first-party structured data breaches Google's local-business review policy. The reviews belong on the page, quoted and attributed. This is a standing rule, not a temporary omission.",
+      "Don't set a reviewer's own words in uppercase, and don't let a source mark outrank the person who wrote the quote.",
+      "Don't invent copy to fill a shape. Sixteen services are named and undescribed on purpose; a grid of icon-and-paragraph cards would be sixteen invented claims.",
+      "Don't introduce cards outside the review column, or a radius above 5px.",
+      "Don't animate anything below the first viewport.",
+      "Don't use stock photography or a stock illustration in place of the work light."
+    ]
+  }
+}
