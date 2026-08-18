@@ -1,0 +1,964 @@
+/*
+  Ronniegears Mobile Mechanic: the house dark-professional canon, Trent green.
+
+  Sibling to the Showroom Shine, CJ Valeting, M&A Auto Service and A V Car
+  systems: graphite ground, hairline rules as the only structural device, one
+  rationed chromatic accent, wide-stretched Archivo caps against plain
+  sentence-case body, flat depth. The accent is the whole of the divergence, by
+  instruction.
+
+  Three things this client forces that the siblings did not:
+
+  1. There are no photographs and none may be invented, so the hero is lit
+     rather than shot. The reviews describe a man who turns up on a driveway
+     and stays till very late, so the light is a cordless LED work light stood
+     low on the ground, not a lamp hung over a workshop floor.
+
+  2. The evidence is unusually strong and unusually specific: 5.0 from eleven
+     ratings, twelve years, an NVQ Level 3, fully insured. Four checkable facts
+     earn a band of their own along the foot of the first viewport, where the
+     photographed siblings put a photograph.
+
+  3. The listing names sixteen services and describes none of them. Sixteen
+     invented descriptions would be sixteen invented claims, so the section is
+     built as a typographic index in four groups instead of a wall of prose.
+*/
+
+:root {
+  /* Ground. A degree green, so the work light has somewhere to sit. */
+  --graphite-ground: #0b0f0d;
+  --graphite-panel: #111614;
+  --graphite-raised: #171d1a;
+
+  /* Accent: Trent green, rationed */
+  --trent: #45a37a;
+  --trent-bright: #6fc79c;
+  --trent-deep: #2f7355;
+  --trent-ink: #04120c;
+
+  /* Text ramp */
+  --workshop-white: #f2f5f3;
+  --steel-mid: #bfc7c2;
+  --steel-dim: #939c97;
+
+  /* Rules */
+  --hairline: rgba(242, 245, 243, 0.12);
+  --hairline-strong: rgba(242, 245, 243, 0.22);
+
+  /* Shape */
+  --r-focus: 2px;
+  --r-button: 3px;
+  --r-frame: 4px;
+  --r-card: 5px;
+
+  /* Rhythm */
+  --gutter: clamp(1.25rem, 4vw, 2.5rem);
+  --block: 3rem;
+  --grid-gap: clamp(1.5rem, 3vw, 2.5rem);
+  --section-pad: clamp(4.5rem, 10vh, 7.5rem);
+  --container: 1180px;
+  --measure: 68ch;
+
+  /* Motion */
+  --ease-state: 150ms ease-out;
+  --ease-settle: cubic-bezier(0.22, 1, 0.36, 1);
+
+  color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  margin: 0;
+  background: var(--graphite-ground);
+  color: var(--workshop-white);
+  font-family: var(--font-archivo), "Helvetica Neue", Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* --- Browser surfaces carry the design too ------------------------------ */
+
+::selection {
+  background: var(--trent);
+  color: var(--trent-ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--trent);
+  outline-offset: 3px;
+  border-radius: var(--r-focus);
+}
+
+* {
+  caret-color: var(--trent);
+  scrollbar-width: thin;
+  scrollbar-color: #27332d var(--graphite-ground);
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--graphite-ground);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #27332d;
+  border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #35473d;
+}
+
+/* --- Type ---------------------------------------------------------------- */
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  font-weight: 650;
+  line-height: 1.1;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+  font-stretch: 120%;
+  text-wrap: balance;
+}
+
+p,
+figure,
+blockquote,
+dl,
+dd,
+ul {
+  margin: 0;
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 0.2em;
+  text-decoration-thickness: 1px;
+}
+
+/* Sticky topbar clearance for in-page anchors. */
+section[id] {
+  scroll-margin-top: 84px;
+}
+
+/* --- Shared furniture ---------------------------------------------------- */
+
+.container {
+  width: 100%;
+  max-width: var(--container);
+  margin: 0 auto;
+  padding-inline: var(--gutter);
+}
+
+.section {
+  border-top: 1px solid var(--hairline);
+  padding-block: var(--section-pad);
+}
+
+.sectionHead {
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
+}
+
+/* The one green rule under a heading, so the accent does structural work
+   rather than only sitting on buttons. */
+.sectionHead::after {
+  content: "";
+  display: block;
+  width: 2.75rem;
+  height: 2px;
+  margin-top: 1rem;
+  background: var(--trent);
+}
+
+.sectionBody {
+  margin-top: var(--block);
+}
+
+.lead {
+  max-width: var(--measure);
+  color: var(--steel-mid);
+  font-size: clamp(1.02rem, 1.6vw, 1.16rem);
+  text-wrap: pretty;
+}
+
+.footnote {
+  margin-top: 2rem;
+  color: var(--steel-dim);
+  font-size: 0.92rem;
+}
+
+.textLink {
+  color: var(--trent);
+  text-decoration: underline;
+  text-decoration-color: rgba(69, 163, 122, 0.4);
+  transition: text-decoration-color var(--ease-state);
+}
+
+.textLink:hover {
+  text-decoration-color: var(--trent);
+}
+
+.visuallyHidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* --- Buttons ------------------------------------------------------------- */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  padding: 0.95rem 1.6rem;
+  border: 1px solid transparent;
+  border-radius: var(--r-button);
+  font: inherit;
+  font-weight: 650;
+  font-size: 0.95rem;
+  font-stretch: 108%;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    background-color var(--ease-state),
+    border-color var(--ease-state),
+    color var(--ease-state);
+}
+
+.btnPrimary {
+  background: var(--trent);
+  color: var(--trent-ink);
+}
+
+.btnPrimary:hover {
+  background: var(--trent-bright);
+}
+
+.btnGhost {
+  border-color: var(--hairline-strong);
+  color: var(--workshop-white);
+}
+
+.btnGhost:hover {
+  border-color: var(--trent);
+  color: var(--trent);
+}
+
+.btnSmall {
+  padding: 0.6rem 1rem;
+  font-size: 0.85rem;
+}
+
+/* --- Topbar -------------------------------------------------------------- */
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  border-bottom: 1px solid var(--hairline);
+  background: rgba(11, 15, 13, 0.82);
+  backdrop-filter: blur(10px);
+}
+
+.topbarInner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 64px;
+}
+
+.brandMark {
+  font-weight: 650;
+  font-size: 0.95rem;
+  font-stretch: 118%;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.brandMarkShort {
+  display: none;
+}
+
+@media (max-width: 700px) {
+  .brandMarkFull {
+    display: none;
+  }
+  .brandMarkShort {
+    display: inline;
+  }
+}
+
+/* --- Hero ---------------------------------------------------------------- */
+
+.hero {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 92svh;
+  overflow: hidden;
+  padding-block: clamp(3.5rem, 9vh, 6rem) 0;
+}
+
+/*
+  The work light. This is the hero image. There is no photograph of this
+  business and none may be invented, so the driveway is lit rather than shot,
+  and the light is a produced asset (public/worklight.svg) with authored
+  seven-stop falloff and its grain baked in, not a stack of flat CSS ramps.
+  Green only: a second hue here would break the one-accent rule.
+*/
+.heroLight {
+  position: absolute;
+  inset: -12% -6% -6%;
+  z-index: -1;
+  background: url("/worklight.svg") 70% 58% / cover no-repeat;
+  pointer-events: none;
+}
+
+.heroInner {
+  flex: 1;
+  display: flex;
+  align-items: center;
+}
+
+.heroGrid {
+  display: grid;
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: center;
+}
+
+/*
+  Grid children default to min-width: auto, so the longest word in the lockup
+  was setting the container's floor and pushing the whole first viewport wider
+  than the phone. The hero clips overflow, so it read as a cropped headline
+  rather than as a scrollbar.
+*/
+.heroGrid > * {
+  min-width: 0;
+}
+
+.heroName {
+  display: flex;
+  flex-direction: column;
+  font-size: clamp(1.95rem, 7.4vw, 5.4rem);
+  font-stretch: 128%;
+  letter-spacing: -0.012em;
+  line-height: 0.98;
+}
+
+.heroSub {
+  margin-top: 1.5rem;
+  color: var(--trent);
+  font-size: 0.9rem;
+  font-weight: 650;
+  font-stretch: 112%;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.heroTagline {
+  max-width: 46ch;
+  margin-top: 1.15rem;
+  color: var(--steel-mid);
+  font-size: clamp(1.05rem, 2vw, 1.28rem);
+  line-height: 1.5;
+  text-wrap: pretty;
+}
+
+.heroActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  margin-top: 2.25rem;
+}
+
+/*
+  Where the photographed siblings run a full-bleed photo of the owner's own
+  work, this business has four checkable facts and no photograph. The band is
+  the evidence, pinned along the foot of the first viewport so it is read
+  before any scrolling happens.
+*/
+.credBand {
+  border-top: 1px solid var(--hairline);
+  background: rgba(11, 15, 13, 0.55);
+}
+
+.credBandInner {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.credCell {
+  padding: 1.1rem 0 1.25rem;
+}
+
+.credCell + .credCell {
+  padding-left: clamp(0.85rem, 2.2vw, 1.75rem);
+  border-left: 1px solid var(--hairline);
+}
+
+.credLabel {
+  color: var(--steel-dim);
+  font-size: 0.7rem;
+  font-weight: 650;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.credValue {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.45rem;
+  font-size: clamp(0.98rem, 1.7vw, 1.2rem);
+  font-weight: 650;
+  font-stretch: 112%;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.15;
+}
+
+.credNote {
+  margin-top: 0.3rem;
+  color: var(--steel-dim);
+  font-size: 0.8rem;
+  line-height: 1.35;
+}
+
+/* --- Stars --------------------------------------------------------------- */
+
+.stars {
+  display: inline-flex;
+  gap: 2px;
+}
+
+.starIcon {
+  width: 13px;
+  height: 13px;
+  flex: none;
+}
+
+/* --- How it works -------------------------------------------------------- */
+
+.promiseList {
+  display: grid;
+  gap: 0;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.promiseItem {
+  padding: 0 clamp(1rem, 2.4vw, 2rem);
+}
+
+.promiseItem:first-child {
+  padding-left: 0;
+}
+
+.promiseItem:last-child {
+  padding-right: 0;
+}
+
+.promiseItem + .promiseItem {
+  border-left: 1px solid var(--hairline);
+}
+
+.promiseTitle {
+  font-size: 1rem;
+  font-stretch: 112%;
+  letter-spacing: 0.06em;
+}
+
+.promiseBody {
+  margin-top: 0.9rem;
+  color: var(--steel-mid);
+  line-height: 1.6;
+  text-wrap: pretty;
+}
+
+/* --- Services ------------------------------------------------------------ */
+
+.serviceGroups {
+  display: grid;
+  gap: clamp(2.25rem, 4vw, 3.25rem);
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.serviceGroupTitle {
+  padding-bottom: 0.85rem;
+  border-bottom: 1px solid var(--hairline-strong);
+  font-size: 0.78rem;
+  font-stretch: 108%;
+  letter-spacing: 0.16em;
+  color: var(--trent);
+}
+
+.serviceList {
+  margin-top: 0.35rem;
+}
+
+.serviceItem {
+  padding: 0.7rem 0;
+  border-bottom: 1px solid var(--hairline);
+  color: var(--workshop-white);
+  font-size: 1.02rem;
+  line-height: 1.35;
+}
+
+/* --- Area ---------------------------------------------------------------- */
+
+.areaLead {
+  max-width: 24ch;
+  font-size: clamp(1.6rem, 4.4vw, 2.6rem);
+  font-weight: 650;
+  font-stretch: 116%;
+  line-height: 1.18;
+  letter-spacing: -0.005em;
+  text-transform: none;
+  text-wrap: balance;
+}
+
+.areaBase {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem 1rem;
+  margin-top: 2.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--hairline);
+}
+
+.areaBaseLabel {
+  color: var(--steel-dim);
+  font-size: 0.7rem;
+  font-weight: 650;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.areaBaseValue {
+  font-size: 1.02rem;
+}
+
+/* --- Discounts ----------------------------------------------------------- */
+
+.discountBand {
+  border-top: 1px solid var(--hairline);
+  padding-block: clamp(3rem, 6vh, 4.25rem);
+  background: var(--graphite-panel);
+}
+
+.discountInner {
+  display: grid;
+  grid-template-columns: 8.5rem minmax(0, 1fr);
+  gap: 0.65rem clamp(1.5rem, 3vw, 2.5rem);
+  align-items: baseline;
+}
+
+.discountHeading {
+  font-size: 0.78rem;
+  font-stretch: 108%;
+  letter-spacing: 0.16em;
+  color: var(--trent);
+}
+
+.discountLead {
+  max-width: 58ch;
+  font-size: clamp(1.05rem, 2vw, 1.24rem);
+  line-height: 1.5;
+  text-wrap: pretty;
+}
+
+.discountNote {
+  grid-column: 2;
+  color: var(--steel-dim);
+  font-size: 0.9rem;
+}
+
+/* --- Reviews ------------------------------------------------------------- */
+
+/*
+  Eleven reviews of wildly uneven length, from three lines to three
+  paragraphs. A grid would either crop them or leave holes, so they run in
+  masonry-like columns and are simply allowed to be the length they are.
+*/
+.reviewColumns {
+  columns: 3;
+  column-gap: var(--grid-gap);
+}
+
+.reviewCard {
+  break-inside: avoid;
+  margin-bottom: var(--grid-gap);
+  padding: 1.5rem 1.5rem 1.35rem;
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-card);
+  background: var(--graphite-panel);
+  transition: border-color var(--ease-state);
+}
+
+.reviewCard:hover {
+  border-color: var(--hairline-strong);
+}
+
+.reviewTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.reviewDate {
+  color: var(--steel-dim);
+  font-size: 0.78rem;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.reviewTitle {
+  margin-top: 0.85rem;
+  font-size: 1rem;
+  font-stretch: 106%;
+  font-weight: 650;
+  letter-spacing: 0.005em;
+  line-height: 1.35;
+  /* The reviewer wrote the title. Setting it in caps shouts on their behalf. */
+  text-transform: none;
+  text-wrap: pretty;
+}
+
+.reviewQuote {
+  margin-top: 0.7rem;
+  color: var(--steel-mid);
+  font-size: 0.98rem;
+  line-height: 1.62;
+  white-space: pre-line;
+  text-wrap: pretty;
+}
+
+.reviewName {
+  display: block;
+  margin-top: 1.1rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--hairline);
+  color: var(--steel-dim);
+  font-size: 0.82rem;
+  letter-spacing: 0.06em;
+}
+
+/* --- Contact ------------------------------------------------------------- */
+
+.locationGrid {
+  display: grid;
+  gap: var(--grid-gap);
+  grid-template-columns: repeat(4, 1fr);
+  margin-top: 2.5rem;
+}
+
+.locationCell dt {
+  color: var(--steel-dim);
+  font-size: 0.7rem;
+  font-weight: 650;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.locationCell dd {
+  margin-top: 0.6rem;
+  color: var(--steel-mid);
+  line-height: 1.5;
+}
+
+.locationStrong {
+  display: block;
+  color: var(--workshop-white);
+  font-size: clamp(1.05rem, 1.8vw, 1.2rem);
+  font-weight: 650;
+  font-stretch: 110%;
+  font-variant-numeric: tabular-nums;
+  text-decoration: none;
+}
+
+a.locationStrong:hover {
+  color: var(--trent);
+}
+
+.locationNote {
+  display: block;
+  margin-top: 0.4rem;
+  color: var(--steel-dim);
+  font-size: 0.85rem;
+}
+
+/* --- Closing call -------------------------------------------------------- */
+
+.booking {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border-top: 1px solid var(--hairline);
+  padding-block: clamp(5rem, 12vh, 8rem);
+  text-align: center;
+}
+
+/* The work light again, turned down and centred, behind the number. */
+.bookingLight {
+  position: absolute;
+  inset: -20% -6%;
+  z-index: -1;
+  background: url("/worklight-close.svg") center / cover no-repeat;
+  pointer-events: none;
+}
+
+.bookingLead {
+  max-width: 44ch;
+  margin: 1.75rem auto 0;
+  color: var(--steel-mid);
+  font-size: clamp(1.05rem, 2vw, 1.24rem);
+  text-wrap: pretty;
+}
+
+.bookingPhone {
+  display: inline-block;
+  margin-top: 2.25rem;
+  color: var(--trent);
+  font-size: clamp(2rem, 7vw, 3.6rem);
+  font-weight: 650;
+  font-stretch: 122%;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
+  text-decoration: none;
+  transition: color var(--ease-state);
+}
+
+.bookingPhone:hover {
+  color: var(--trent-bright);
+}
+
+.bookingHours {
+  margin-top: 1rem;
+  color: var(--steel-dim);
+  font-size: 0.92rem;
+  letter-spacing: 0.06em;
+}
+
+.booking .sectionHead::after {
+  margin-inline: auto;
+}
+
+/* --- Footer -------------------------------------------------------------- */
+
+.footer {
+  border-top: 1px solid var(--hairline);
+  padding-block: 2.5rem 3.25rem;
+  color: var(--steel-dim);
+  font-size: 0.85rem;
+  line-height: 1.6;
+}
+
+/* --- The one authored moment --------------------------------------------- */
+
+/*
+  The lamp comes up, then the lockup settles under it. One orchestrated
+  entrance on the first viewport only; nothing else on the page animates in.
+*/
+@media (prefers-reduced-motion: no-preference) {
+  .heroLight {
+    animation: lampUp 1400ms var(--ease-settle) both;
+  }
+
+  .rise {
+    animation: rise 900ms var(--ease-settle) both;
+  }
+
+  .rise-1 {
+    animation-delay: 120ms;
+  }
+  .rise-2 {
+    animation-delay: 220ms;
+  }
+  .rise-3 {
+    animation-delay: 320ms;
+  }
+  .rise-4 {
+    animation-delay: 420ms;
+  }
+}
+
+@keyframes lampUp {
+  from {
+    opacity: 0.35;
+    filter: brightness(0.5);
+  }
+  to {
+    opacity: 1;
+    filter: brightness(1);
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* --- Responsive ---------------------------------------------------------- */
+
+@media (max-width: 1080px) {
+  .serviceGroups {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .reviewColumns {
+    columns: 2;
+  }
+
+  .locationGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 860px) {
+  .promiseList {
+    grid-template-columns: 1fr;
+  }
+
+  .promiseItem {
+    padding: 1.5rem 0;
+  }
+
+  .promiseItem:first-child {
+    padding-top: 0;
+  }
+
+  .promiseItem + .promiseItem {
+    border-left: 0;
+    border-top: 1px solid var(--hairline);
+  }
+}
+
+@media (max-width: 720px) {
+  :root {
+    --block: 2.25rem;
+  }
+
+  .hero {
+    min-height: 86svh;
+    padding-top: 1.25rem;
+  }
+
+  .heroName {
+    font-stretch: 110%;
+    letter-spacing: -0.005em;
+  }
+
+  .heroTagline {
+    max-width: none;
+  }
+
+  /* The lamp is thrown from the right of a wide frame. Cover-cropping a phone
+     out of that frame carries the pool off the screen, so it is positioned
+     back into view rather than left centred. */
+  .heroLight {
+    inset: -6% -6% -4%;
+    background-position: 63% 56%;
+  }
+
+  .credBandInner {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .credCell {
+    padding: 0.95rem 0 1rem;
+  }
+
+  .credCell + .credCell {
+    padding-left: 0;
+    border-left: 0;
+  }
+
+  .credCell:nth-child(2n) {
+    padding-left: clamp(0.85rem, 4vw, 1.5rem);
+    border-left: 1px solid var(--hairline);
+  }
+
+  .credCell:nth-child(n + 3) {
+    border-top: 1px solid var(--hairline);
+  }
+
+  .reviewColumns {
+    columns: 1;
+  }
+
+  .locationGrid {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+
+  .serviceGroups {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 420px) {
+  .heroName {
+    font-stretch: 100%;
+  }
+
+  .heroActions .btn {
+    flex: 1 1 100%;
+  }
+
+  .discountInner {
+    grid-template-columns: 1fr;
+  }
+
+  .discountNote {
+    grid-column: 1;
+  }
+}

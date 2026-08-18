@@ -1,0 +1,62 @@
+{
+  "title": "Ronniegears Mobile Mechanic — choose the visual world",
+  "question": "The roll landed on Nottingham Head-Badge. Keep it, take an alternate, or re-roll.",
+  "options": [
+    {
+      "id": "assigned",
+      "label": "Nottingham Head-Badge",
+      "kicker": "THE ROLL",
+      "lineage": "Raleigh of Nottingham head badges, waterslide transfers and gold box-lining on enamelled frames",
+      "thesis": "A maker's badge, not a brochure: the credentials are struck into the head badge and gold lining rules every edge.",
+      "palette": ["#0d1411", "#c9a13f", "#8e2b23", "#efe7d6"],
+      "materials": ["baked enamel", "gold-leaf box lining", "struck brass badge", "waterslide transfer"],
+      "viewport": "Deep enamel field ruled by a single gold hairline box. The name sits inside a struck badge with 12+ YEARS and NVQ LEVEL 3 curved around it; the phone number is the one filled gold plate below.",
+      "risk": "Gold on dark tips into luxury-detailing if the lining goes thin and the lettering gets fussy. It has to stay a workshop badge, not a wedding invitation.",
+      "board": "https://impeccable.style/worlds/cards/design-canon-swiss-grid-poster-wall.webp"
+    },
+    {
+      "id": "challenger-swiss",
+      "label": "Swiss Poster Wall",
+      "lineage": "Swiss International Style concert-poster wall: one modular grid, objective type, one signal colour",
+      "thesis": "One grid disciplines everything; the credentials become the composition and the number is the only colour on the page.",
+      "palette": ["#f4f3f0", "#111111", "#d0342c"],
+      "materials": ["unprinted poster white", "Akzidenz black", "one signal red"],
+      "viewport": "White ground, flush-left Akzidenz stack, a bar of geometric rhythm, the phone number as the only red object above the fold.",
+      "case": "Fuses cleanly and is the clearest thing on the list, but it belongs to nobody in Nottingham, and a bright poster-white page fights the scene the visitor is actually in: outdoors, at dusk, next to a car that will not start.",
+      "hero": "https://impeccable.style/worlds/cards/design-canon-swiss-grid-poster-wall-hero.webp"
+    },
+    {
+      "id": "challenger-cutting-bench",
+      "label": "Cutting Bench Rail",
+      "lineage": "A film cutting bench flattened into a sheet: a perforated select rail, punched frames, grease-pencil marks",
+      "thesis": "Every service is a frame strung along one perforated rail; state is a mark, never a colour.",
+      "palette": ["#000000", "#e8632a", "#f2f0eb"],
+      "materials": ["coarse film grain", "flag-orange ink", "punched perforation"],
+      "viewport": "True black with a flag-orange rail crossing at a fixed height, the business name in one punched white window, the number in the next.",
+      "case": "Fuses poorly because a frame strip and grease-pencil states carry no meaning for a page whose only job is one phone call. The orange-on-black workshop energy is real, but the machinery around it is borrowed from a job nobody here does.",
+      "hero": "https://impeccable.style/worlds/cards/operate-a-cutting-bench-select-rail-hero.webp"
+    },
+    {
+      "id": "challenger-glazier",
+      "label": "Glazier Partition",
+      "lineage": "A steel-framed glass partition wall: black glazing bars, seeded white panes, a few saturated colour fields",
+      "thesis": "The page is a wall elevation: one pane per thing Ronnie fixes, and only the pane that matters right now is lit.",
+      "palette": ["#141414", "#e9eceb", "#1e4fd8", "#b5601c"],
+      "materials": ["matte black glazing bar", "hand-rolled seeded glass", "backlit cobalt pane"],
+      "viewport": "A grid of black bars over watery white glass; the sixteen services read as panes and the call pane burns cobalt.",
+      "case": "Fuses adequately and the one-lit-pane idea does real work for a service list, but the pale glass ground reads cold and clinical for a trade whose whole promise is that a bloke turns up on your driveway.",
+      "hero": "https://impeccable.style/worlds/cards/craft-making-glazier-colorfield-partition-hero.webp"
+    }
+  ],
+  "reroll": true,
+  "canon": true,
+  "canonCard": {
+    "label": "The house canon",
+    "thesis": "The dark professional standard your last four sites share, executed at full craft.",
+    "palette": ["#0f1214", "#e8e6e3", "#c9a13f"],
+    "materials": ["graphite ground", "one accent colour", "worklamp-lit hero"],
+    "viewport": "Graphite ground lit rather than photographed, name and number in the first viewport, credentials on a hairline plate beneath.",
+    "risk": "It is a sibling of Showroom, CJ, M&A and A V. Only the accent tells them apart."
+  },
+  "steer": true
+}
