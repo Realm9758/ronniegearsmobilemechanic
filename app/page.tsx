@@ -176,10 +176,12 @@ export default function Page() {
         </section>
 
         <section className="discountBand" id="discounts">
-          <div className="container">
+          <div className="container discountInner">
             <h2 className="sectionHead">{discounts.heading}</h2>
-            <p className="discountLead">{discounts.lead}</p>
-            <p className="discountNote">{discounts.note}</p>
+            <div>
+              <p className="discountLead">{discounts.lead}</p>
+              <p className="discountNote">{discounts.note}</p>
+            </div>
           </div>
         </section>
 

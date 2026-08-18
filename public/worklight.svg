@@ -9,67 +9,75 @@
     cordless LED work light stood on the ground low and right, throwing up and
     across, with a much weaker domestic wash falling from high on the far side.
 
-    A modern LED work light genuinely reads white-green rather than white, so
-    the accent is the light, and no second hue is needed to make the scene
-    physical. Green is a luminous hue: at the opacities the cobalt sibling
-    needed, this pool would glow like a nightclub. It is held roughly a third
-    lower, and the ground stays near-black. Only the pool is lit.
+    Built in five parts, because a single radial gradient is a smudge and not a
+    lamp however carefully its stops are tuned:
 
-    Falloff is authored across seven stops so the pool has a hot core, a long
-    shoulder and a real edge, and the whole pool is squashed to 72% height,
-    because a lamp standing on the ground throws an ellipse and not an orb.
-    The white core is deliberately small and deliberately dim: run wide or run
-    hot, it greys the green out, the light stops belonging to this palette, and
-    the pool floats mid-frame instead of standing on a driveway. The throw
-    wedge and the contact shadow underneath are what put it on the ground. Grain is baked in over the top,
-    both to kill banding across a wide dark gradient and to give the light
-    something to sit in.
+      1. pool     the light lying ON the ground. A hard-squashed ellipse low in
+                  the frame, not a circle at mid-height. This is what makes the
+                  light read as standing on something.
+      2. contact  the ground darkening under and behind the pool. A lamp with
+                  no contact shadow floats.
+      3. head     the lamp itself: a small, genuinely hot core at the near edge
+                  of the pool, where the fitting would be sitting.
+      4. throw    the wedge running up and away across the frame, masked so it
+                  dies before the top edge.
+      5. house    a much weaker domestic wash falling from high on the far
+                  side, so the scene has more than one source.
+
+    A modern LED work light genuinely reads white-green rather than white, so
+    the accent is the light and no second hue is needed to make the scene
+    physical. Green is a luminous hue: at the opacities the cobalt sibling
+    needed, this would glow like a nightclub. Everything is held lower, the
+    ground stays near-black, and only the pool is lit.
+
+    Grain is baked in over the top, both to kill banding across a wide dark
+    gradient and to give the light something to sit in.
   -->
   <defs>
-    <radialGradient id="lamp" cx="0.735" cy="0.64" r="0.55"
-                    gradientTransform="matrix(1 0 0 0.72 0 0.18)">
-      <stop offset="0" stop-color="#f4fdf8" stop-opacity="0.38"/>
-      <stop offset="0.045" stop-color="#d9f7e7" stop-opacity="0.4"/>
-      <stop offset="0.12" stop-color="#8ee0b9" stop-opacity="0.36"/>
-      <stop offset="0.24" stop-color="#4fb387" stop-opacity="0.25"/>
-      <stop offset="0.4" stop-color="#2f8a62" stop-opacity="0.14"/>
-      <stop offset="0.65" stop-color="#1f5b43" stop-opacity="0.055"/>
+    <radialGradient id="pool" cx="0.7" cy="0.82" r="0.62"
+                    gradientTransform="matrix(1 0 0 0.3 0 0.574)">
+      <stop offset="0" stop-color="#d7f5e6" stop-opacity="0.4"/>
+      <stop offset="0.12" stop-color="#9ae5c1" stop-opacity="0.33"/>
+      <stop offset="0.28" stop-color="#57bb8f" stop-opacity="0.22"/>
+      <stop offset="0.46" stop-color="#358f68" stop-opacity="0.12"/>
+      <stop offset="0.68" stop-color="#22503c" stop-opacity="0.045"/>
       <stop offset="1" stop-color="#12241c" stop-opacity="0"/>
     </radialGradient>
 
-    <!--
-      The throw. A work light on the ground does not make a circle; it makes a
-      wedge that runs away from the lamp across whatever it is standing on.
-      Masked so it fades before it reaches the top of the frame.
-    -->
-    <linearGradient id="throwFade" x1="1" y1="1" x2="0.15" y2="0.1">
+    <linearGradient id="contact" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.62" stop-color="#000000" stop-opacity="0.05"/>
+      <stop offset="0.86" stop-color="#000000" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.62"/>
+    </linearGradient>
+
+    <radialGradient id="head" cx="0.795" cy="0.775" r="0.1"
+                    gradientTransform="matrix(1 0 0 0.62 0 0.294)">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.62"/>
+      <stop offset="0.3" stop-color="#e4fbef" stop-opacity="0.32"/>
+      <stop offset="0.62" stop-color="#8fdcb6" stop-opacity="0.11"/>
+      <stop offset="1" stop-color="#3f9a70" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="throwFade" x1="1" y1="1" x2="0.15" y2="0.05">
       <stop offset="0" stop-color="#ffffff" stop-opacity="1"/>
-      <stop offset="0.45" stop-color="#ffffff" stop-opacity="0.5"/>
+      <stop offset="0.38" stop-color="#ffffff" stop-opacity="0.42"/>
       <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
     </linearGradient>
     <mask id="throwMask">
       <rect width="1600" height="1000" fill="url(#throwFade)"/>
     </mask>
-    <linearGradient id="throw" x1="1" y1="1" x2="0" y2="0.25">
-      <stop offset="0" stop-color="#63c294" stop-opacity="0.26"/>
-      <stop offset="0.4" stop-color="#2f7355" stop-opacity="0.095"/>
+    <linearGradient id="throw" x1="0.95" y1="0.85" x2="0.1" y2="0.15">
+      <stop offset="0" stop-color="#63c294" stop-opacity="0.2"/>
+      <stop offset="0.4" stop-color="#2f7355" stop-opacity="0.07"/>
       <stop offset="1" stop-color="#2f7355" stop-opacity="0"/>
     </linearGradient>
 
-    <!-- The weak domestic wash from high on the far side. -->
     <radialGradient id="house" cx="0.12" cy="0.06" r="0.5">
-      <stop offset="0" stop-color="#cfe6da" stop-opacity="0.11"/>
-      <stop offset="0.4" stop-color="#63917d" stop-opacity="0.042"/>
+      <stop offset="0" stop-color="#cfe6da" stop-opacity="0.1"/>
+      <stop offset="0.4" stop-color="#63917d" stop-opacity="0.038"/>
       <stop offset="1" stop-color="#1b2b24" stop-opacity="0"/>
     </radialGradient>
-
-    <!-- Ground shadow, so the pool sits on something. -->
-    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#000000" stop-opacity="0"/>
-      <stop offset="0.6" stop-color="#000000" stop-opacity="0.07"/>
-      <stop offset="0.82" stop-color="#000000" stop-opacity="0.24"/>
-      <stop offset="1" stop-color="#000000" stop-opacity="0.5"/>
-    </linearGradient>
 
     <filter id="grain" x="0" y="0" width="100%" height="100%">
       <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="7" stitchTiles="stitch"/>
@@ -82,8 +90,9 @@
 
   <rect width="1600" height="1000" fill="#0b0f0d"/>
   <rect width="1600" height="1000" fill="url(#house)"/>
+  <rect width="1600" height="1000" fill="url(#contact)"/>
   <rect width="1600" height="1000" fill="url(#throw)" mask="url(#throwMask)"/>
-  <rect width="1600" height="1000" fill="url(#lamp)"/>
-  <rect width="1600" height="1000" fill="url(#floor)"/>
+  <rect width="1600" height="1000" fill="url(#pool)"/>
+  <rect width="1600" height="1000" fill="url(#head)"/>
   <rect width="1600" height="1000" filter="url(#grain)" opacity="0.55"/>
 </svg>
